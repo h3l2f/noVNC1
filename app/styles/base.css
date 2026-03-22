@@ -186,6 +186,7 @@ html {
 
 #noVNC_fallback_error {
   z-index: 1000;
+  display: none !important;
   visibility: hidden;
   /* Put a dark background in front of everything but the error,
      and don't let mouse events pass through */
